@@ -1,60 +1,62 @@
 # profil
 
-The canonical public profile, visual theme, color palettes, and brand assets
-for **Teknologipunktet AS**.
+Den kanoniske offentlige profilen, det visuelle temaet, fargepalettene og
+merkevareressursene for **Teknologipunktet AS**.
 
-This repository is the source of truth for the brand layer shared by the
-company's software. It is a reference first, not a package. Company projects
-may copy what they need; external readers should treat it as the reference and
-ask before reusing anything.
+Dette repositoriet er kilden til sannhet for merkevarelaget som deles av
+selskapets programvare. Det er først og fremst en referanse, ikke en pakke.
+Selskapsprosjekter kan kopiere det de trenger; eksterne lesere bør behandle det
+som referansen og spørre før de gjenbruker noe.
 
-## Contents
+## Innhold
 
-| Path | Purpose |
+| Sti | Formål |
 | --- | --- |
-| [`PROFILE.md`](PROFILE.md) | Company identity, public facts, language, and voice. |
-| [`profile.json`](profile.json) | The same public facts as machine-readable data. |
-| [`THEME.md`](THEME.md) | The shared visual system and palette rules. |
-| [`tokens/tokens.json`](tokens/tokens.json) | Canonical palette, type, shape, and spacing values. |
-| [`tokens/theme.css`](tokens/theme.css) | Web-ready CSS variables with light and dark roles. |
-| [`assets/`](assets/README.md) | Logos, icons, images, and the Roboto Mono files. |
+| [`PROFILE.md`](PROFILE.md) | Selskapsidentitet, offentlige fakta, språk og tone. |
+| [`profile.json`](profile.json) | De samme offentlige faktaene som maskinlesbare data. |
+| [`THEME.md`](THEME.md) | Det felles visuelle systemet og reglene for paletten. |
+| [`tokens/tokens.json`](tokens/tokens.json) | Kanoniske verdier for palett, typografi, form og avstand. |
+| [`tokens/theme.css`](tokens/theme.css) | Nettklare CSS-variabler med roller for lyst og mørkt tema. |
+| [`assets/`](assets/README.md) | Logoer, ikoner, bilder og Roboto Mono-filene. |
 
-## How to use it
+## Slik bruker du det
 
-- Read `PROFILE.md` before writing company copy.
-- Read `THEME.md` before designing or styling anything.
-- Company projects may copy assets from `assets/`; keep the folder names and
-  do not re-export them in place.
-- Use `tokens/tokens.json` for values, or `tokens/theme.css` for CSS custom
-  properties. The font files live in `assets/fonts/Roboto_Mono/`.
+- Les `PROFILE.md` før du skriver tekst for selskapet.
+- Les `THEME.md` før du designer eller styler noe.
+- Selskapsprosjekter kan kopiere ressurser fra `assets/`; behold mappenavnene,
+  og ikke eksporter dem på nytt der de ligger.
+- Bruk `tokens/tokens.json` for verdier, eller `tokens/theme.css` for
+  egendefinerte CSS-egenskaper. Skriftfilene ligger i
+  `assets/fonts/Roboto_Mono/`.
 
-## Canonical, not a package
+## Kanonisk, ikke en pakke
 
-Applications may compose layouts differently, but they must not invent a
-second accent, typeface, or palette. Product-specific variants belong in that
-product's own design document and must keep the shared identity intact.
+Applikasjoner kan sette sammen layoutene på ulike måter, men de må ikke finne
+opp en ekstra aksentfarge, skrifttype eller palett. Produktspesifikke varianter
+hører hjemme i produktets eget designdokument og må bevare den felles
+identiteten intakt.
 
-There is intentionally no build step, npm/Go package, preview site, or
-automatic sync yet. The repository is a reference that future tooling can
-build on.
+Det finnes med vilje ingen byggesteg, npm-/Go-pakke, forhåndsvisningsside eller
+automatisk synkronisering ennå. Repositoriet er en referanse som fremtidig
+verktøy kan bygge videre på.
 
-## Public repository
+## Offentlig repositorium
 
-This repository is public. Never add credentials, secrets, customer data,
-internal endpoints, private configuration, or anything that is not
-already public or safe to publish. All contact details and the portrait here
-are already published on `teknologipunktet.no`; see
-[`assets/README.md`](assets/README.md) for provenance.
+Dette repositoriet er offentlig. Legg aldri til påloggingsinformasjon,
+hemmeligheter, kundedata, interne endepunkter, privat konfigurasjon eller noe
+som ikke allerede er offentlig eller trygt å publisere. Alle kontaktopplysninger
+og portrettet her er allerede publisert på `teknologipunktet.no`; se
+[`assets/README.md`](assets/README.md) for opphav.
 
-## Rights
+## Rettigheter
 
-© Teknologipunktet AS. All rights reserved. Public visibility does not grant
-permission to reuse the brand assets or copy. No reuse licence is granted.
-Roboto Mono is licensed under the SIL Open Font License 1.1; see
-[`assets/fonts/Roboto_Mono/OFL.txt`](assets/fonts/Roboto_Mono/OFL.txt).
+© Teknologipunktet AS. Alle rettigheter forbeholdt. Offentlig synlighet gir
+ikke tillatelse til å gjenbruke merkevareressursene eller tekstene. Det gis
+ingen gjenbrukslisens. Roboto Mono er lisensiert under SIL Open Font License
+1.1; se [`assets/fonts/Roboto_Mono/OFL.txt`](assets/fonts/Roboto_Mono/OFL.txt).
 
-## Provenance
+## Opphav
 
-The assets are byte-for-byte copies of files already used by the company's
-applications. The logo is a 256×256 PNG; no vector master exists yet. The
-website and OMS keep their own app-specific manifests and design documents.
+Ressursene er byte-for-byte-kopier av filer som allerede brukes av selskapets
+applikasjoner. Logoen er en 256×256 PNG; det finnes ennå ingen vektormaster.
+Nettstedet og OMS har sine egne appspesifikke manifest og designdokumenter.
