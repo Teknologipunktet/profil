@@ -1,0 +1,25 @@
+{
+  "legalName": "Teknologipunktet AS",
+  "brandName": "teknologipunktet.no",
+  "domain": "teknologipunktet.no",
+  "email": "info@teknologipunktet.no",
+  "phone": "913 98 497",
+  "organizationNumber": "938 192 952",
+  "address": {
+    "locality": "Nordfjordeid",
+    "region": "Vestland",
+    "country": "Norway",
+    "countryCode": "NO"
+  },
+  "language": "nb_NO",
+  "operator": {
+    "name": "August Justinus Gran",
+    "role": "Telekom/IT-tekniker og fullstack-utvikler",
+    "github": "https://github.com/0xViva"
+  },
+  "links": {
+    "website": "https://teknologipunktet.no",
+    "github": "https://github.com/Teknologipunktet",
+    "linkedin": "https://www.linkedin.com/company/teknologipunktet/"
+  }
+}
