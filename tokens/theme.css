@@ -1,0 +1,128 @@
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../assets/fonts/Roboto_Mono/RobotoMono-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../assets/fonts/Roboto_Mono/RobotoMono-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Raw palette */
+  --tp-white: #ffffff;
+  --tp-blue-100: oklch(93.2% 0.032 255.585);
+  --tp-blue-400: oklch(70.7% 0.165 254.624);
+  --tp-blue-500: oklch(62.3% 0.214 259.815);
+  --tp-blue-600: oklch(54.6% 0.245 262.881);
+  --tp-blue-700: oklch(48.8% 0.243 264.376);
+  --tp-stone-100: oklch(97% 0.001 106.424);
+  --tp-stone-200: oklch(92.3% 0.003 48.717);
+  --tp-stone-300: oklch(86.9% 0.005 56.366);
+  --tp-stone-400: oklch(70.9% 0.01 56.259);
+  --tp-stone-500: oklch(55.3% 0.013 58.071);
+  --tp-stone-600: oklch(44.4% 0.011 73.639);
+  --tp-stone-700: oklch(37.4% 0.01 67.558);
+  --tp-stone-800: oklch(26.8% 0.007 34.298);
+  --tp-gray-200: oklch(92.8% 0.006 264.531);
+  --tp-gray-300: oklch(87.2% 0.01 258.338);
+  --tp-gray-400: oklch(70.7% 0.022 261.325);
+  --tp-gray-500: oklch(55.1% 0.027 264.364);
+  --tp-gray-600: oklch(44.6% 0.03 256.802);
+  --tp-gray-700: oklch(37.3% 0.034 259.733);
+  --tp-gray-800: oklch(27.8% 0.033 256.848);
+  --tp-gray-900: oklch(21% 0.034 264.665);
+  --tp-gray-950: oklch(13% 0.028 261.692);
+  --tp-green-400: oklch(79.2% 0.209 151.711);
+  --tp-green-500: oklch(72.3% 0.219 149.579);
+  --tp-green-600: oklch(62.7% 0.194 149.214);
+  --tp-red-300: oklch(80.8% 0.114 19.571);
+  --tp-red-500: oklch(63.7% 0.237 25.331);
+  --tp-red-600: oklch(57.7% 0.245 27.325);
+  --tp-yellow-400: oklch(85.2% 0.199 91.936);
+  --tp-purple-400: oklch(71.4% 0.203 305.504);
+
+  /* Type */
+  --tp-font-mono: "Roboto Mono", monospace;
+  --tp-text-xs: 0.75rem;
+  --tp-text-sm: 0.875rem;
+  --tp-text-base: 1rem;
+  --tp-text-lg: 1.125rem;
+  --tp-text-xl: 1.25rem;
+  --tp-text-2xl: 1.5rem;
+  --tp-text-3xl: 1.875rem;
+  --tp-leading-caption: 1.333;
+  --tp-leading-label: 1.25rem;
+  --tp-leading-body: 1.5;
+  --tp-leading-lead: 1.625;
+  --tp-leading-title: 1.75rem;
+  --tp-leading-headline: 2rem;
+  --tp-leading-display: 2.25rem;
+
+  /* Shape */
+  --tp-radius-md: 0.375rem;
+  --tp-radius-lg: 0.5rem;
+  --tp-radius-xl: 0.75rem;
+  --tp-radius-2xl: 1rem;
+  --tp-radius-3xl: 1.5rem;
+  --tp-radius-full: 9999px;
+
+  /* Space */
+  --tp-space-1: 0.25rem;
+  --tp-space-2: 0.5rem;
+  --tp-space-3: 0.75rem;
+  --tp-space-4: 1rem;
+  --tp-space-5: 1.25rem;
+  --tp-space-6: 1.5rem;
+  --tp-space-8: 2rem;
+  --tp-space-10: 2.5rem;
+  --tp-space-12: 3rem;
+
+  /* Dense internal tools may use --tp-gray-950 for the dark page ground (OMS);
+     the default brand mapping here is gray-900. */
+  /* Brand roles — light */
+  --tp-color-accent: var(--tp-blue-500);
+  --tp-color-accent-hover: var(--tp-blue-600);
+  --tp-color-accent-deep: var(--tp-blue-700);
+  --tp-color-accent-soft: var(--tp-blue-400);
+  --tp-color-accent-wash: var(--tp-blue-100);
+  --tp-color-on-accent: var(--tp-white);
+  --tp-color-page: var(--tp-stone-200);
+  --tp-color-surface: var(--tp-stone-100);
+  --tp-color-inset: var(--tp-stone-200);
+  --tp-color-rule: var(--tp-stone-300);
+  --tp-color-text: var(--tp-stone-800);
+  --tp-color-text-muted: var(--tp-stone-600);
+  --tp-color-link: var(--tp-blue-700);
+  --tp-color-focus: var(--tp-blue-400);
+  --tp-color-success: var(--tp-green-500);
+  --tp-color-success-soft: var(--tp-green-400);
+  --tp-color-success-deep: var(--tp-green-600);
+  --tp-color-danger: var(--tp-red-500);
+  --tp-color-danger-soft: var(--tp-red-300);
+  --tp-color-danger-deep: var(--tp-red-600);
+  --tp-color-status-warning: var(--tp-yellow-400);
+  --tp-color-status-finalized: var(--tp-purple-400);
+  --tp-color-status-neutral: var(--tp-gray-400);
+}
+
+:root.dark {
+  color-scheme: dark;
+
+  --tp-color-page: var(--tp-gray-900);
+  --tp-color-surface: var(--tp-gray-800);
+  --tp-color-inset: var(--tp-gray-700);
+  --tp-color-rule: var(--tp-gray-700);
+  --tp-color-text: var(--tp-white);
+  --tp-color-text-muted: var(--tp-gray-300);
+  --tp-color-link: var(--tp-blue-400);
+  --tp-color-accent-wash: color-mix(in oklab, var(--tp-blue-500) 20%, transparent);
+}
