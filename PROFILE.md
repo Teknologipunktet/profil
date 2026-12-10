@@ -20,7 +20,7 @@ machine-readable copy; keep the two in sync.
 A local one-person IT workshop serving two equal audiences:
 
 - **Private customers:** broadband, internet, TV and decoders, PC and laptop,
-  phone and mobile, tablet and iPad.
+  phone and mobile, tablet and iPad, and cables.
 - **Businesses:** software development, system integration, IT operations,
   networking and infrastructure, server hosting and administration, and
   ongoing user support.
